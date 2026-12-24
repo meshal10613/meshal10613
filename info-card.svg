@@ -1,80 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="397" viewBox="0 0 480 397" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-<defs><linearGradient id="ibg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
-<rect width="480" height="397" rx="12" fill="url(#ibg)"/>
-<rect x="0.5" y="0.5" width="479" height="396" rx="12" fill="none" stroke="#30363d"/>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="425" viewBox="0 0 480 425" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs>
+  <linearGradient id="ibg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#111722"/>
+    <stop offset="1" stop-color="#0d1117"/>
+  </linearGradient>
+</defs>
+
+<rect width="480" height="425" rx="12" fill="url(#ibg)"/>
+<rect x="0.5" y="0.5" width="479" height="424" rx="12" fill="none" stroke="#30363d"/>
+
 <line x1="0" y1="30" x2="480" y2="30" stroke="#30363d"/>
-<circle cx="20" cy="15.0" r="5" fill="#ff5f56"/>
-<circle cx="36" cy="15.0" r="5" fill="#ffbd2e"/>
-<circle cx="52" cy="15.0" r="5" fill="#27c93f"/>
-<text x="240.0" y="19.0" fill="#7d8590" font-size="12" text-anchor="middle">meshal10613@github: M E S H A L</text>
-  
-<g opacity="0" transform="translate(0,5)"><text x="20" y="60.0" font-size="14" font-weight="700"><tspan fill="#3fb950">meshal10613</tspan><tspan fill="#7d8590">@</tspan><tspan fill="#22d3ee">github</tspan></text><line x1="192" y1="56.0" x2="460" y2="56.0" stroke="#30363d" stroke-opacity="0.8"/><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.15s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-<g opacity="0" transform="translate(0,5)"><text x="20" y="80.5" fill="#ffa657" font-size="12.5" font-weight="700">Now</text><text x="112" y="80.5" fill="#c9d1d9" font-size="12.5">Co-Founder &amp; COO at Opygen</text><animate attributeName="opacity" from="0" to="1" begin="0.21s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.21s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-<g opacity="0" transform="translate(0,5)"><text x="20" y="101.0" fill="#ffa657" font-size="12.5" font-weight="700">Prev</text><text x="112" y="101.0" fill="#c9d1d9" font-size="12.5">MERN Stack Developer Intern at Softriple Inc.</text><animate attributeName="opacity" from="0" to="1" begin="0.27s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.27s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-  
-<g opacity="0" transform="translate(0,5)">
+
+<circle cx="20" cy="15" r="5" fill="#ff5f56"/>
+<circle cx="36" cy="15" r="5" fill="#ffbd2e"/>
+<circle cx="52" cy="15" r="5" fill="#27c93f"/>
+
+<text x="240" y="19" fill="#7d8590" font-size="12" text-anchor="middle">meshal10613@github: M E S H A L</text>
+
+<!-- Profile -->
+<g>
+  <text x="20" y="60" font-size="14" font-weight="700">
+    <tspan fill="#3fb950">meshal10613</tspan>
+    <tspan fill="#7d8590">@</tspan>
+    <tspan fill="#22d3ee">github</tspan>
+  </text>
+  <line x1="192" y1="56" x2="460" y2="56" stroke="#30363d" stroke-opacity="0.8"/>
+</g>
+
+<g>
+  <text x="20" y="80.5" fill="#ffa657" font-size="12.5" font-weight="700">Now</text>
+  <text x="112" y="80.5" fill="#c9d1d9" font-size="12.5">Co-Founder &amp; COO at Opygen</text>
+</g>
+
+<g>
+  <text x="20" y="101" fill="#ffa657" font-size="12.5" font-weight="700">Prev</text>
+  <text x="112" y="101" fill="#c9d1d9" font-size="12.5">MERN Stack Developer Intern at Softriple Inc.</text>
+</g>
+
+<g>
   <text x="20" y="121.5" fill="#ffa657" font-size="12.5" font-weight="700">Edu</text>
   <text x="112" y="121.5" fill="#c9d1d9" font-size="12.5">B.Sc. in CSE, University of Global Village | Ongoing</text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.33s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.33s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
 </g>
-  
-<g opacity="0" transform="translate(0,5)">
-  <text x="20" y="142.0" fill="#ffa657" font-size="12.5" font-weight="700">Edu</text><text x="112" y="142.0" fill="#c9d1d9" font-size="12.5">Diploma in CST, Barisal Polytechnic Institute</text><animate attributeName="opacity" from="0" to="1" begin="0.39s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.39s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-  
-<g opacity="0" transform="translate(0,5)"><text x="20" y="172.8" fill="#58a6ff" font-size="12.5" font-weight="700">&#8212; Stack</text><line x1="72" y1="168.8" x2="460" y2="168.8" stroke="#30363d" stroke-opacity="0.8"/><animate attributeName="opacity" from="0" to="1" begin="0.51s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.51s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
 
-<g opacity="1" transform="translate(0,0)">
+<g>
+  <text x="20" y="142" fill="#ffa657" font-size="12.5" font-weight="700">Edu</text>
+  <text x="112" y="142" fill="#c9d1d9" font-size="12.5">Diploma in CST, Barisal Polytechnic Institute</text>
+</g>
+
+<!-- Stack -->
+<g>
+  <text x="20" y="172.8" fill="#58a6ff" font-size="12.5" font-weight="700">— Stack</text>
+  <line x1="72" y1="168.8" x2="460" y2="168.8" stroke="#30363d" stroke-opacity="0.8"/>
+</g>
+
+<g>
   <text x="20" y="193.2" fill="#ffa657" font-size="12.5" font-weight="700">Language</text>
-  <text x="112" y="193.2" fill="#c9d1d9" font-size="12.5">
-    <tspan x="112" dy="0">C, C++, Go, SQL, Python, JavaScript, TypeScript</tspan>
-    <tspan x="112" dy="14"></tspan>
-  </text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.57s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.57s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+  <text x="112" y="193.2" fill="#c9d1d9" font-size="12.5">C, C++, Go, SQL, Python, JavaScript, TypeScript</text>
 </g>
- 
-<g opacity="1" transform="translate(0,0)">
+
+<g>
   <text x="20" y="213.7" fill="#ffa657" font-size="12.5" font-weight="700">Frontend</text>
-    <text x="112" y="213.7" fill="#c9d1d9" font-size="12.5"><tspan x="112" dy="0">HTML5, CSS3, Tailwind CSS, React, Next.js, Redux</tspan>
-    <tspan x="112" dy="14"></tspan>
-  </text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.63s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.63s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+  <text x="112" y="213.7" fill="#c9d1d9" font-size="12.5">HTML5, CSS3, Tailwind CSS, React, Next.js, Redux</text>
 </g>
- 
-<g opacity="1" transform="translate(0,0)">
+
+<g>
   <text x="20" y="234.2" fill="#ffa657" font-size="12.5" font-weight="700">Backend</text>
   <text x="112" y="234.2" fill="#c9d1d9" font-size="12.5">
-    <tspan x="112" dy="0">Node.js, Express.js, Nest.js, FastAPI, Echo, Fiber</tspan>
-    <tspan x="112" dy="14">Rest API, GraphQL</tspan>
+    <tspan x="112" dy="0">Node.js, Express.js, Fastify, Nest.js, FastAPI, Echo, Fiber</tspan>
+    <tspan x="112" dy="14">REST API, GraphQL</tspan>
   </text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.69s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.69s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
 </g>
- 
-<g opacity="1" transform="translate(0,0)">
+
+<g>
   <text x="20" y="268.7" fill="#ffa657" font-size="12.5" font-weight="700">Database</text>
-  <text x="112" y="268.7" fill="#c9d1d9" font-size="12.5">
-    <tspan x="112" dy="0">MongoDB, Mongoose, PostgreSQL, Prisma, GORM, Redis</tspan>
-    <tspan x="112" dy="14"></tspan>
-  </text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.75s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+  <text x="112" y="268.7" fill="#c9d1d9" font-size="12.5">MongoDB, Mongoose, PostgreSQL, Prisma, GORM, Redis</text>
 </g>
- 
-<g opacity="1" transform="translate(0,0)">
+
+<g>
   <text x="20" y="289.2" fill="#ffa657" font-size="12.5" font-weight="700">Cloud</text>
-  <text x="112" y="289.2" fill="#c9d1d9" font-size="12.5">
-    <tspan x="112" dy="0">Nginx, Docker, AWS</tspan>
-    <tspan x="112" dy="14"></tspan>
-  </text>
-  <animate attributeName="opacity" from="0" to="1" begin="0.81s" dur="0.4s" fill="freeze"/>
-  <animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.81s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+  <text x="112" y="289.2" fill="#c9d1d9" font-size="12.5">Nginx, Docker, AWS</text>
 </g>
 
+<!-- Currently Learning -->
+<g>
+  <text x="20" y="319" fill="#58a6ff" font-size="12.5" font-weight="700">— Learning</text>
+  <line x1="100" y1="315" x2="460" y2="315" stroke="#30363d" stroke-opacity="0.8"/>
+</g>
 
-<!--<g opacity="0" transform="translate(0,5)"><text x="20" y="306.0" fill="#58a6ff" font-size="12.5" font-weight="700">&#8212; Highlights</text><line x1="112" y1="302.0" x2="460" y2="302.0" stroke="#30363d" stroke-opacity="0.8"/><animate attributeName="opacity" from="0" to="1" begin="0.93s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.93s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-<g opacity="0" transform="translate(0,5)"><circle cx="23" cy="323.2" r="2.5" fill="#3fb950"/><text x="34" y="327.2" fill="#c9d1d9" font-size="12.5">Your first highlight goes here</text><animate attributeName="opacity" from="0" to="1" begin="0.99s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="0.99s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g>
-<g opacity="0" transform="translate(0,5)"><circle cx="23" cy="343.7" r="2.5" fill="#3fb950"/><text x="34" y="347.7" fill="#c9d1d9" font-size="12.5">Your second highlight goes here</text><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.4s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 5" to="0 0" begin="1.05s" dur="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/></g> -->
+<g>
+  <text x="20" y="342" fill="#ffa657" font-size="12.5" font-weight="700">Currently</text>
+  <text x="112" y="342" fill="#c9d1d9" font-size="12.5">Rust, Systems Programming</text>
+</g>
+
+<g>
+  <text x="20" y="363" fill="#ffa657" font-size="12.5" font-weight="700">Mindset</text>
+  <text x="112" y="363" fill="#c9d1d9" font-size="12.5">Forward Deployed Engineer (FDE)</text>
+</g>
+
+<g>
+  <text x="20" y="384" fill="#ffa657" font-size="12.5" font-weight="700">Exploring</text>
+  <text x="112" y="384" fill="#c9d1d9" font-size="12.5">System Design, Architecture &amp; Problem Solving</text>
+</g>
+
 </svg>
