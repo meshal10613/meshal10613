@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="874" viewBox="0 0 840 874" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="499" viewBox="0 0 840 874" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
 <rect width="840" height="874" rx="12" fill="url(#bg)"/>
 <rect x="0.5" y="0.5" width="839" height="873" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
